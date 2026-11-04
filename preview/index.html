@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Embodiment Log — a robotics and embodied AI student's field log. Experiments, perception traces, and artifacts." />
+  <meta name="description" content="Hafidz Syadi — AI undergraduate at IPB University building small robots, perception systems, and multi-agent simulations. Field notes, experiments, and artifacts." />
   <meta name="theme-color" content="#0A0B09" />
-  <title>Embodiment Log — Robotics &amp; Embodied AI</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <title>Hafidz Syadi — Robotics &amp; Embodied AI</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet" />
@@ -23,9 +24,9 @@
 
   <header class="nav">
     <div class="nav-inner">
-      <a class="brand" href="#top" aria-label="Embodiment Log home">
+      <a class="brand" href="#top" aria-label="Hafidz Syadi — Embodiment Log home">
         <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-name">HAFID</span>
+        <span class="brand-name">HAFIDZ SYADI</span>
         <span class="brand-sub">/ EMBODIMENT LOG</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -47,9 +48,9 @@
         <div class="hero-copy">
           <p class="eyebrow mono"><span class="amber">00</span> / FIELD LOG — 2026</p>
           <h1 data-detect="HEADING" data-conf="0.99"><span class="line">Perception, motion,</span><span class="line">and the <em>messy</em></span><span class="line">space between.</span></h1>
-          <p class="hero-sub" data-detect="PARAGRAPH" data-conf="0.97">Robotics &amp; embodied AI student. I study how machines see, decide, and recover when the real world refuses to cooperate.</p>
+          <p class="hero-sub" data-detect="PARAGRAPH" data-conf="0.97">AI student at IPB University. I build small robots and perception systems, then write down what breaks when they meet the real world.</p>
           <div class="hero-meta mono" data-detect="METADATA" data-conf="0.93">
-            <div><span>BASE</span><strong>LOCAL / UTC+7</strong></div>
+            <div><span>BASE</span><strong>INDONESIA / UTC+7</strong></div>
             <div><span>FOCUS</span><strong>EMBODIED INTELLIGENCE</strong></div>
             <div><span>LAST CALIBRATION</span><strong>2026.11.04</strong></div>
           </div>
@@ -87,8 +88,8 @@
         <div class="section-body">
           <p class="lead" data-detect="ABSTRACT" data-conf="0.96">I build small systems that <em>perceive</em>, <em>decide</em>, and <em>move</em> — then I write down what breaks.</p>
           <div class="abstract-cols">
-            <p>Most of my work lives between a model and a motor: sim-to-real transfer, perception under bad lighting, and the unglamorous calibration that makes a demo survive longer than thirty seconds.</p>
-            <p>This site is a field log, not a highlight reel. Experiments are labeled by status. Failures stay in the record.</p>
+            <p>Most of my work lives between a model and a motor: computer vision, multi-agent simulation, embedded sensors, and the unglamorous calibration that makes a demo survive longer than thirty seconds.</p>
+            <p>This site is a field log, not a highlight reel. Experiments are labeled by status. Coursework and failures stay in the record.</p>
           </div>
         </div>
       </div>
@@ -98,54 +99,84 @@
       <div class="container">
         <div class="section-head">
           <div class="section-label mono"><span class="amber">02</span> / SELECTED EXPERIMENTS</div>
-          <div class="section-note mono">03 RECORDS / 2025—2026</div>
+          <div class="section-note mono">05 RECORDS / 2025—2026</div>
         </div>
 
         <div class="work-list">
-          <a class="work-row" href="#work" data-detect="EXPERIMENT" data-conf="0.98">
-            <div class="work-id mono"><span class="amber">E-01</span><span class="pill archived">ARCHIVED</span></div>
+          <a class="work-row" href="https://github.com/Syadi14/Smart-roof-IoT" target="_blank" rel="noreferrer" data-detect="EXPERIMENT" data-conf="0.98">
+            <div class="work-id mono"><span class="amber">E-01</span><span class="pill live">LIVE</span></div>
             <div class="work-main">
-              <h2>Sim-to-real locomotion</h2>
-              <p>A small quadruped learns to walk on ground it was never trained on.</p>
+              <h2>Smart clothesline</h2>
+              <p>An ESP32 clothesline that senses rain, closes its roof, and reports to a live dashboard over MQTT.</p>
             </div>
-            <pre class="work-ascii" aria-hidden="true">   o------o
-  /|      |\
- o |      | o
-   o------o
-    /|  |\
-   o o  o o</pre>
-            <div class="work-year mono"><span>2025</span><span class="arrow" aria-hidden="true">↗</span></div>
-          </a>
-
-          <a class="work-row" href="#work" data-detect="EXPERIMENT" data-conf="0.97">
-            <div class="work-id mono"><span class="amber">E-02</span><span class="pill live">LIVE</span></div>
-            <div class="work-main">
-              <h2>Vision-guided grasping</h2>
-              <p>Six-DOF arm, one RGB-D camera, and a lot of calibration.</p>
-            </div>
-            <pre class="work-ascii" aria-hidden="true">      o
-     / \
-    o   o
-   /     \
-  o       [##]
-   \     /
-    o---o</pre>
+            <pre class="work-ascii" aria-hidden="true">   .  .  .
+  ________
+ /  RAIN  \
+/__________\
+   |    |
+   |____|</pre>
             <div class="work-year mono"><span>2026</span><span class="arrow" aria-hidden="true">↗</span></div>
           </a>
 
-          <a class="work-row" href="#work" data-detect="EXPERIMENT" data-conf="0.91">
-            <div class="work-id mono"><span class="amber">E-03</span><span class="pill failed">FAILED</span></div>
+          <a class="work-row" href="https://github.com/Syadi14/computer-vision-from-scratch" target="_blank" rel="noreferrer" data-detect="EXPERIMENT" data-conf="0.96">
+            <div class="work-id mono"><span class="amber">E-02</span><span class="pill archived">ARCHIVED</span></div>
             <div class="work-main">
-              <h2>Low-light perception</h2>
-              <p>What the model sees when the lights go out, and why it stopped seeing.</p>
+              <h2>Computer vision from scratch</h2>
+              <p>Classic vision operations rebuilt pixel by pixel: HSV thresholding, point operations, and histogram equalization.</p>
             </div>
             <pre class="work-ascii" aria-hidden="true">+--+--+--+
-|..|##|..|
+|  |##|  |
 +--+--+--+
-|..|..|##|
-+--+--+--+</pre>
+|  |##|  |
++--+--+--+
+  0.94</pre>
             <div class="work-year mono"><span>2025</span><span class="arrow" aria-hidden="true">↗</span></div>
           </a>
+
+          <a class="work-row" href="https://github.com/Syadi14/multi-agent-systems" target="_blank" rel="noreferrer" data-detect="EXPERIMENT" data-conf="0.94">
+            <div class="work-id mono"><span class="amber">E-03</span><span class="pill archived">ARCHIVED</span></div>
+            <div class="work-main">
+              <h2>Multi-agent systems</h2>
+              <p>Boids flocking and Tileworld agents that plan, replan, and recover when the world changes.</p>
+            </div>
+            <pre class="work-ascii" aria-hidden="true">  >   >   >
+>   >   >
+  >   >   >
+>   >   ></pre>
+            <div class="work-year mono"><span>2025</span><span class="arrow" aria-hidden="true">↗</span></div>
+          </a>
+
+          <a class="work-row" href="https://github.com/Syadi14/embedded-robotics-coursework" target="_blank" rel="noreferrer" data-detect="EXPERIMENT" data-conf="0.92">
+            <div class="work-id mono"><span class="amber">E-04</span><span class="pill course">COURSE</span></div>
+            <div class="work-main">
+              <h2>Embedded robotics</h2>
+              <p>A line-following robot built on Arduino: five IR sensors, motor control, and a stop condition for intersections.</p>
+            </div>
+            <pre class="work-ascii" aria-hidden="true">| | | | |
+=========
+|  ___  |
+| |   | |
+o-|___|-o
+   o o</pre>
+            <div class="work-year mono"><span>2025</span><span class="arrow" aria-hidden="true">↗</span></div>
+          </a>
+
+          <a class="work-row" href="https://github.com/Syadi14/machine-learning-coursework" target="_blank" rel="noreferrer" data-detect="EXPERIMENT" data-conf="0.90">
+            <div class="work-id mono"><span class="amber">E-05</span><span class="pill course">COURSE</span></div>
+            <div class="work-main">
+              <h2>Machine learning coursework</h2>
+              <p>Twelve notebooks from regression to reinforcement learning, using a rice-field productivity dataset.</p>
+            </div>
+            <pre class="work-ascii" aria-hidden="true">  o   o
+ / \ / \
+o   o   o
+ \ / \ /
+  o   o</pre>
+            <div class="work-year mono"><span>2025</span><span class="arrow" aria-hidden="true">↗</span></div>
+          </a>
+        </div>
+        <div class="work-more mono">
+          <a class="text-link" href="https://github.com/Syadi14" target="_blank" rel="noreferrer">ALL REPOSITORIES <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -187,7 +218,7 @@
               </svg>
             </div>
             <div class="plate-meta mono"><span>PLATE 01</span><span>RANGE SWEEP</span></div>
-            <p class="plate-caption">270° sweep, 12 Hz. The ring gaps are where the sensor lost the wall.</p>
+            <p class="plate-caption">A bench sweep before the robot had a body. The ring gaps are where the sensor lost the wall.</p>
           </article>
 
           <article class="plate" data-detect="ARTIFACT" data-conf="0.94">
@@ -214,7 +245,7 @@
               </svg>
             </div>
             <div class="plate-meta mono"><span>PLATE 02</span><span>MOTOR CURRENT</span></div>
-            <p class="plate-caption">Actuator trace during a failed grasp. The spike is the moment it gave up.</p>
+            <p class="plate-caption">Motor current during a turn. The spike is the moment the robot lost the line.</p>
           </article>
 
           <article class="plate" data-detect="ARTIFACT" data-conf="0.89">
@@ -236,12 +267,12 @@
                   <circle cx="220" cy="172" r="2" /><circle cx="238" cy="178" r="2.5" /><circle cx="250" cy="160" r="2" />
                 </g>
                 <rect x="140" y="80" width="130" height="120" fill="none" stroke="var(--amber)" />
-                <text x="144" y="74" fill="var(--amber)" font-family="IBM Plex Mono, monospace" font-size="8">CLUSTER 03 / 0.88</text>
-                <text x="18" y="288" fill="currentColor" fill-opacity=".45" font-family="IBM Plex Mono, monospace" font-size="8">POINT CLOUD / 1,204 PTS</text>
+                <text x="144" y="74" fill="var(--amber)" font-family="IBM Plex Mono, monospace" font-size="8">FLOCK 03 / 0.88</text>
+                <text x="18" y="288" fill="currentColor" fill-opacity=".45" font-family="IBM Plex Mono, monospace" font-size="8">AGENTS / 24</text>
               </svg>
             </div>
-            <div class="plate-meta mono"><span>PLATE 03</span><span>POINT CLOUD</span></div>
-            <p class="plate-caption">A cluster that looked like a hand until it moved. Confidence is not truth.</p>
+            <div class="plate-meta mono"><span>PLATE 03</span><span>AGENT FLOCK</span></div>
+            <p class="plate-caption">Twenty-four agents, three rules. The cluster is not a leader.</p>
           </article>
         </div>
       </div>
@@ -254,14 +285,15 @@
           <p class="lead" data-detect="BIO" data-conf="0.96">AI student. Robotics obsessive. Recovering from a failed demo.</p>
           <div class="about-cols">
             <div>
-              <p>I study how intelligent systems behave once they leave the notebook and enter the physical world. My work sits between perception, control, and the quiet engineering required to keep a small robot alive.</p>
-              <p>Most of what I know comes from failed runs, broken mounts, and logs I did not understand the first time. This site is a record of that process.</p>
+              <p>I'm an AI undergraduate at IPB University, studying how intelligent systems behave once they leave the notebook and enter the physical world. My work sits between perception, control, and the quiet engineering required to keep a small robot alive.</p>
+              <p>Most of what I know comes from failed runs, broken mounts, and logs I did not understand the first time. This site is a record of that process — coursework, prototypes, and the occasional thing that actually works.</p>
             </div>
             <dl class="spec mono">
-              <div><dt>ROLE</dt><dd>AI student / robotics</dd></div>
+              <div><dt>EDUCATION</dt><dd>IPB University / AI</dd></div>
+              <div><dt>ROLE</dt><dd>AI undergraduate / robotics</dd></div>
               <div><dt>FOCUS</dt><dd>Embodied intelligence</dd></div>
-              <div><dt>TOOLS</dt><dd>Python, C++, ROS 2, PyTorch, MuJoCo</dd></div>
-              <div><dt>CURRENTLY</dt><dd>Sim-to-real locomotion</dd></div>
+              <div><dt>TOOLS</dt><dd>Python, C++, OpenCV, Arduino</dd></div>
+              <div><dt>CURRENTLY</dt><dd>Line-follower &amp; perception</dd></div>
               <div><dt>STATUS</dt><dd class="signal">Open to collaboration</dd></div>
             </dl>
           </div>
@@ -274,12 +306,12 @@
         <div class="section-label mono"><span class="amber">05</span> / CONTACT</div>
         <div class="section-body">
           <p class="contact-kicker mono">OPEN TO INTERNSHIPS / RESEARCH COLLABORATION</p>
-          <a class="contact-mail" href="mailto:hello@example.com" data-detect="EMAIL" data-conf="0.99">hello@example.com <span aria-hidden="true">↗</span></a>
+          <a class="contact-mail" href="https://github.com/Syadi14" target="_blank" rel="noreferrer" data-detect="GITHUB PROFILE" data-conf="0.99">github.com/Syadi14 <span aria-hidden="true">↗</span></a>
           <div class="contact-links mono">
-            <a href="#">GITHUB</a>
-            <a href="#">LINKEDIN</a>
-            <a href="#">SCHOLAR</a>
-            <a href="#">CV.PDF</a>
+            <a href="https://github.com/Syadi14" target="_blank" rel="noreferrer">GITHUB</a>
+            <a href="https://github.com/Syadi14?tab=repositories" target="_blank" rel="noreferrer">REPOSITORIES</a>
+            <span>EMAIL / ON REQUEST</span>
+            <span>INDONESIA / UTC+7</span>
           </div>
         </div>
       </div>
@@ -288,9 +320,9 @@
 
   <footer class="footer">
     <div class="container footer-inner mono">
-      <span>© 2026 HAFID / EMBODIMENT LOG</span>
+      <span>© 2026 HAFIDZ SYADI / EMBODIMENT LOG</span>
       <span>LOCAL <span id="clock">00:00:00</span></span>
-      <span>MOCKUP 01 / PLACEHOLDER CONTENT</span>
+      <span>PREVIEW 01 / WORK IN PROGRESS</span>
     </div>
   </footer>
 
