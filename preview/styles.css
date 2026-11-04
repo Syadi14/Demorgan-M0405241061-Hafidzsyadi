@@ -434,7 +434,32 @@ h1 .line { display: block; }
 }
 .work-year .arrow { color: var(--amber); font-size: 14px; }
 
-.work-more { display: flex; justify-content: flex-end; margin-top: 24px; }
+.work-more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px 24px;
+  margin-top: 24px;
+}
+
+.work-also {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 18px;
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+.work-also-label { color: rgba(232, 226, 210, 0.35); }
+.work-also a {
+  padding-bottom: 2px;
+  color: var(--muted);
+  border-bottom: 1px solid transparent;
+}
+.work-also a:hover { color: var(--amber); border-color: var(--amber); }
+.work-also a span { color: rgba(232, 226, 210, 0.35); }
 
 /* Artifacts */
 .plate-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -711,6 +736,8 @@ h1 .line { display: block; }
   .plate-grid { grid-template-columns: 1fr; }
   .work-row { grid-template-columns: 72px 1fr; gap: 12px 16px; }
   .work-year { grid-column: 2; justify-content: flex-start; gap: 12px; }
+  .work-more { justify-content: flex-start; }
+  .work-also { gap: 6px 14px; }
   .footer { padding-bottom: 96px; }
   .footer-inner { flex-direction: column; }
   .contact-mail { font-size: clamp(2rem, 9vw, 3rem); word-break: break-all; }
